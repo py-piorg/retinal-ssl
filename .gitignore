@@ -1,0 +1,6 @@
+aptos/
+*.pt
+results/
+__pycache__/
+kaggle.json
+*.zip
